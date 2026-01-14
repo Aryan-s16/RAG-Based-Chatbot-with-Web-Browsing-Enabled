@@ -73,7 +73,7 @@ Fyora AI/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/fyora-ai.git
+git clone https://github.com/Aryan-s16/RAG-Based-Chatbot-with-Web-Browsing-Enabled.git
 cd fyora-ai
 ```
 
