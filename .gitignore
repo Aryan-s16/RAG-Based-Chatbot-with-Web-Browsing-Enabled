@@ -1,0 +1,17 @@
+# Fyora AI
+
+## Environment Variables
+GROQ_API_KEY=
+TAVILY_API_KEY=
+
+## Ignore
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+chroma_db/
+uploads/
+.DS_Store
+dist/
